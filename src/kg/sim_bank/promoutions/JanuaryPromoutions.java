@@ -8,5 +8,6 @@ public class JanuaryPromoutions {
         System.out.println("January12345");
         System.out.println("January123456");
         System.out.println("January1234567");
+        System.out.println("January12345678");
     }
 }
